@@ -4,7 +4,7 @@ export const SITE_DESCRIPTION =
   "A modern, structured developer documentation hub and educational knowledge base engineered for high-performance internal-link graph SEO.";
 
 export const BASE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://devpath-kb.local";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://devpath-knowledge-base.vercel.app";
 
 export const PROJECT_METADATA = {
   projectTitle: "Internal-Link Graph Optimization for a Knowledge Base",
